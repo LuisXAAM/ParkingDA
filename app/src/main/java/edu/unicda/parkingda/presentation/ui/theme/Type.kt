@@ -1,4 +1,4 @@
-package edu.unicda.parkingda.ui.theme
+package edu.unicda.parkingda.presentation.ui.theme
 
 import androidx.compose.material3.Typography
 import androidx.compose.ui.text.TextStyle

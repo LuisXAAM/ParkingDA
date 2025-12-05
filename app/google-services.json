@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "169071257749",
+    "project_id": "parkingda-16af6",
+    "storage_bucket": "parkingda-16af6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:169071257749:android:3743e2b0479b1acfd4539c",
+        "android_client_info": {
+          "package_name": "edu.unicda.parkingda"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyApWATrfSbdLcW5Fl4UyyPtqRHLFOojuxQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

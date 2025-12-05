@@ -1,3 +1,8 @@
 <resources>
     <string name="app_name">parkingDA</string>
+
+    <!-- IMPORTANTE: Reemplaza este valor con tu Web Client ID de Firebase -->
+    <!-- Para obtenerlo: Firebase Console > Authentication > Sign-in method > Google > Web SDK configuration -->
+    <!-- El Web Client ID tiene el formato: XXXXXXXXX-XXXXXXXXXXXXXXXX.apps.googleusercontent.com -->
+    <string name="default_web_client_id">169071257749-bukrpboscfo7e1ivpcfqt9su9k1lpsjg.apps.googleusercontent.com</string>
 </resources>
